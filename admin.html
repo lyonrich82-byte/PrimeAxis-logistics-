@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>PrimeAxis | Admin Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body class="admin-page">
+
+
+<header class="admin-header">
+
+    <div class="container admin-nav">
+
+        <a href="index.html" class="logo">
+            <span>PRIME</span><b>AXIS</b>
+            <small>LOGISTICS</small>
+        </a>
+
+        <span class="admin-label">
+            ADMIN DASHBOARD
+        </span>
+
+    </div>
+
+</header>
+
+
+<main class="admin-main">
+
+    <div class="container">
+
+
+        <!-- PAGE TITLE -->
+
+        <div class="admin-title">
+
+            <span class="label">
+                PRIMEAXIS MANAGEMENT
+            </span>
+
+            <h1>
+                Shipment Dashboard
+            </h1>
+
+            <p>
+                Create and manage PrimeAxis shipments.
+            </p>
+
+        </div>
+
+
+        <!-- STATISTICS -->
+
+        <div class="admin-stats">
+
+            <div class="admin-stat">
+
+                <span>
+                    TOTAL SHIPMENTS
+                </span>
+
+                <strong id="totalShipments">
+                    0
+                </strong>
+
+            </div>
+
+
+            <div class="admin-stat">
+
+                <span>
+                    IN TRANSIT
+                </span>
+
+                <strong id="transitShipments">
+                    0
+                </strong>
+
+            </div>
+
+
+            <div class="admin-stat">
+
+                <span>
+                    DELIVERED
+                </span>
+
+                <strong id="deliveredShipments">
+                    0
+                </strong>
+
+            </div>
+
+        </div>
+
+
+        <!-- CREATE SHIPMENT -->
+
+        <section class="admin-card">
+
+            <div class="admin-card-title">
+
+                <div>
+
+                    <span class="label">
+                        NEW SHIPMENT
+                    </span>
+
+                    <h2>
+                        Create Shipment
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <form
+                id="shipmentForm"
+                class="shipment-form"
+            >
+
+
+                <h3>
+                    Sender Information
+                </h3>
+
+
+                <div class="form-grid">
+
+                    <input
+                        id="senderName"
+                        type="text"
+                        placeholder="Sender full name"
+                        required
+                    >
+
+                    <input
+                        id="senderPhone"
+                        type="text"
+                        placeholder="Sender phone"
+                        required
+                    >
+
+                </div>
+
+
+                <input
+                    id="senderAddress"
+                    type="text"
+                    placeholder="Sender address"
+                    required
+                >
+
+
+                <h3>
+                    Receiver Information
+                </h3>
+
+
+                <div class="form-grid">
+
+                    <input
+                        id="receiverName"
+                        type="text"
+                        placeholder="Receiver full name"
+                        required
+                    >
+
+                    <input
+                        id="receiverPhone"
+                        type="text"
+                        placeholder="Receiver phone"
+                        required
+                    >
+
+                </div>
+
+
+                <input
+                    id="receiverAddress"
+                    type="text"
+                    placeholder="Receiver address"
+                    required
+                >
+
+
+                <h3>
+                    Shipment Information
+                </h3>
+
+
+                <div class="form-grid">
+
+                    <input
+                        id="packageDescription"
+                        type="text"
+                        placeholder="Package description"
+                        required
+                    >
+
+                    <input
+                        id="packageWeight"
+                        type="text"
+                        placeholder="Weight e.g. 5 kg"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-grid">
+
+                    <input
+                        id="origin"
+                        type="text"
+                        placeholder="Origin"
+                        value="London, United Kingdom"
+                        required
+                    >
+
+                    <input
+                        id="destination"
+                        type="text"
+                        placeholder="Destination"
+                        required
+                    >
+                    <input
+    id="estimatedDelivery"
+    type="date"
+    required
+>
+
+                </div>
+
+
+                <select id="shippingService" required>
+
+                    <option value="">
+                        Select shipping service
+                    </option>
+
+                    <option value="Express Courier">
+                        Express Courier
+                    </option>
+
+                    <option value="Air Freight">
+                        Air Freight
+                    </option>
+
+                    <option value="Ocean Freight">
+                        Ocean Freight
+                    </option>
+
+                    <option value="International Shipping">
+                        International Shipping
+                    </option>
+
+                </select>
+
+
+                <button
+                    type="submit"
+                    class="admin-button"
+                >
+                    Create Shipment
+                </button>
+
+
+            </form>
+
+
+            <div id="shipmentCreated"></div>
+
+        </section>
+
+
+        <!-- SHIPMENT LIST -->
+
+        <section class="admin-card">
+
+            <div class="admin-card-title">
+
+                <div>
+
+                    <span class="label">
+                        SHIPMENTS
+                    </span>
+
+                    <h2>
+                        Shipment Records
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div id="shipmentList">
+
+                <div class="empty-state">
+
+                    No shipments created yet.
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </div>
+
+</main>
+
+
+<footer class="admin-footer">
+
+    © 2026 PrimeAxis.
+    London, United Kingdom.
+
+</footer>
+
+
+<script src="admin.js"></script>
+
+</body>
+
+</html>

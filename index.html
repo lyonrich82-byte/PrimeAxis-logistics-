@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PrimeAxis | Global Logistics</title>
+
+    <meta name="description"
+        content="PrimeAxis is a London-based logistics company providing shipping, courier, freight and delivery solutions.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="header">
+
+    <div class="container nav">
+
+        <a href="#home" class="logo">
+            <span>PRIME</span><b>AXIS</b>
+            <small>LOGISTICS</small>
+        </a>
+
+        <nav id="nav">
+
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#tracking">Track Shipment</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+
+        </nav>
+
+        <button class="menu" onclick="toggleMenu()">
+            ☰
+        </button>
+
+    </div>
+
+</header>
+
+
+<!-- HERO -->
+<section class="hero" id="home">
+
+    <div class="hero-content container">
+
+        <div class="hero-text">
+
+            <div class="eyebrow">
+                LONDON • UNITED KINGDOM
+            </div>
+
+            <h1>
+                Logistics that
+                <span>moves the world.</span>
+            </h1>
+
+            <p>
+                Reliable shipping, courier and freight solutions
+                connecting businesses and people across the UK
+                and international destinations.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#tracking" class="btn red">
+                    Track Shipment
+                </a>
+
+                <a href="#contact" class="btn outline">
+                    Contact Us
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-card">
+
+            <div class="card-top">
+                PRIMEAXIS
+            </div>
+
+            <div class="route">
+                <div>
+                    <strong>UK</strong>
+                    <small>London</small>
+                </div>
+
+                <div class="route-line">
+                    ✈
+                </div>
+
+                <div>
+                    <strong>WORLD</strong>
+                    <small>Global</small>
+                </div>
+            </div>
+
+            <div class="card-bottom">
+                GLOBAL SHIPPING NETWORK
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- QUICK SERVICES -->
+<section class="quick">
+
+    <div class="container quick-grid">
+
+        <div>
+            <strong>01</strong>
+            <span>Express Delivery</span>
+        </div>
+
+        <div>
+            <strong>02</strong>
+            <span>Air Freight</span>
+        </div>
+
+        <div>
+            <strong>03</strong>
+            <span>Ocean Freight</span>
+        </div>
+
+        <div>
+            <strong>04</strong>
+            <span>International Shipping</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- TRACKING -->
+<section class="tracking" id="tracking">
+
+    <div class="container">
+
+        <div class="tracking-box">
+
+            <div>
+
+                <span class="label">
+                    SHIPMENT TRACKING
+                </span>
+
+                <h2>
+                    Track your shipment
+                </h2>
+
+                <p>
+                    Enter your PrimeAxis tracking number below.
+                </p>
+
+            </div>
+
+            <form onsubmit="trackShipment(event)">
+
+                <input
+                    id="trackingNumber"
+                    type="text"
+                    placeholder="Enter tracking number"
+                    required
+                >
+
+                <button>
+                    Track
+                </button>
+
+            </form>
+
+            <div id="trackingResult"></div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SERVICES -->
+<section class="services" id="services">
+
+    <div class="container">
+
+        <div class="heading">
+
+            <span class="label">
+                WHAT WE DO
+            </span>
+
+            <h2>
+                Logistics built for modern business.
+            </h2>
+
+            <p>
+                From individual parcels to commercial freight,
+                PrimeAxis provides flexible logistics solutions.
+            </p>
+
+        </div>
+
+
+        <div class="services-grid">
+
+            <article class="service">
+
+                <div class="service-icon">
+                    ✈
+                </div>
+
+                <h3>
+                    Air Freight
+                </h3>
+
+                <p>
+                    Efficient transportation for
+                    time-sensitive international cargo.
+                </p>
+
+                <a href="#contact">
+                    Learn more →
+                </a>
+
+            </article>
+
+
+            <article class="service">
+
+                <div class="service-icon">
+                    🚚
+                </div>
+
+                <h3>
+                    Courier Delivery
+                </h3>
+
+                <p>
+                    Reliable door-to-door delivery
+                    for parcels and documents.
+                </p>
+
+                <a href="#contact">
+                    Learn more →
+                </a>
+
+            </article>
+
+
+            <article class="service">
+
+                <div class="service-icon">
+                    🚢
+                </div>
+
+                <h3>
+                    Ocean Freight
+                </h3>
+
+                <p>
+                    Cost-effective shipping solutions
+                    for larger commercial cargo.
+                </p>
+
+                <a href="#contact">
+                    Learn more →
+                </a>
+
+            </article>
+
+
+            <article class="service">
+
+                <div class="service-icon">
+                    📦
+                </div>
+
+                <h3>
+                    Warehousing
+                </h3>
+
+                <p>
+                    Secure storage and inventory
+                    solutions for businesses.
+                </p>
+
+                <a href="#contact">
+                    Learn more →
+                </a>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+<section class="about" id="about">
+
+    <div class="container about-grid">
+
+        <div class="about-visual">
+
+            <div class="visual-content">
+
+                <span>
+                    PRIMEAXIS
+                </span>
+
+                <strong>
+                    LONDON
+                </strong>
+
+                <small>
+                    UNITED KINGDOM
+                </small>
+
+            </div>
+
+        </div>
+
+
+        <div class="about-text">
+
+            <span class="label">
+                ABOUT PRIMEAXIS
+            </span>
+
+            <h2>
+                Moving your world forward.
+            </h2>
+
+            <p>
+                PrimeAxis is a London-based logistics company
+                focused on dependable shipping and transportation
+                solutions.
+            </p>
+
+            <p>
+                Our goal is simple: make logistics easier,
+                more transparent and more convenient for
+                individuals and businesses.
+            </p>
+
+
+            <div class="numbers">
+
+                <div>
+                    <strong>UK</strong>
+                    <span>Based</span>
+                </div>
+
+                <div>
+                    <strong>24/7</strong>
+                    <span>Support</span>
+                </div>
+
+                <div>
+                    <strong>Global</strong>
+                    <span>Reach</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROCESS -->
+<section class="process">
+
+    <div class="container">
+
+        <div class="heading">
+
+            <span class="label">
+                HOW IT WORKS
+            </span>
+
+            <h2>
+                Shipping made simple.
+            </h2>
+
+        </div>
+
+
+        <div class="process-grid">
+
+            <div>
+
+                <span>01</span>
+
+                <h3>
+                    Book
+                </h3>
+
+                <p>
+                    Tell us what you need to ship.
+                </p>
+
+            </div>
+
+
+            <div>
+
+                <span>02</span>
+
+                <h3>
+                    Collect
+                </h3>
+
+                <p>
+                    Your shipment is prepared
+                    for transportation.
+                </p>
+
+            </div>
+
+
+            <div>
+
+                <span>03</span>
+
+                <h3>
+                    Transport
+                </h3>
+
+                <p>
+                    Your shipment moves toward
+                    its destination.
+                </p>
+
+            </div>
+
+
+            <div>
+
+                <span>04</span>
+
+                <h3>
+                    Deliver
+                </h3>
+
+                <p>
+                    Your shipment reaches
+                    its destination.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CTA -->
+<section class="cta">
+
+    <div class="container">
+
+        <span class="label">
+            PRIMEAXIS LOGISTICS
+        </span>
+
+        <h2>
+            Ready to move your shipment?
+        </h2>
+
+        <p>
+            Speak with our team about your logistics requirements.
+        </p>
+
+        <a href="#contact" class="btn white">
+            Get Started
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+
+    <div class="container contact-grid">
+
+        <div class="contact-text">
+
+            <span class="label">
+                CONTACT
+            </span>
+
+            <h2>
+                Let's move something.
+            </h2>
+
+            <p>
+                Our team is available to discuss your
+                shipping and logistics requirements.
+            </p>
+
+
+            <div class="details">
+
+                <div>
+                    <strong>Head Office</strong>
+
+                    <p>
+                        London, United Kingdom
+                    </p>
+                </div>
+
+
+                <div>
+                    <strong>Email</strong>
+
+                    <p>
+                        info@primeaxislogistics.com
+                    </p>
+                </div>
+
+
+                <div>
+                    <strong>Phone</strong>
+
+                    <p>
+                        +44 XXX XXX XXXX
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <form class="contact-form"
+              onsubmit="sendMessage(event)">
+
+            <input
+                type="text"
+                placeholder="Full name"
+                required
+            >
+
+            <input
+                type="email"
+                placeholder="Email address"
+                required
+            >
+
+            <input
+                type="text"
+                placeholder="Subject"
+                required
+            >
+
+            <textarea
+                rows="6"
+                placeholder="How can we help?"
+                required
+            ></textarea>
+
+            <button>
+                Send Message
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+
+    <div class="container footer-grid">
+
+        <div>
+
+            <div class="footer-logo">
+                PRIME<b>AXIS</b>
+            </div>
+
+            <p>
+                London-based logistics and
+                transportation solutions.
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h4>Company</h4>
+
+            <a href="#about">
+                About
+            </a>
+
+            <a href="#services">
+                Services
+            </a>
+
+            <a href="#contact">
+                Contact
+            </a>
+
+        </div>
+
+
+        <div>
+
+            <h4>Services</h4>
+
+            <a href="#services">
+                Courier
+            </a>
+
+            <a href="#services">
+                Air Freight
+            </a>
+
+            <a href="#services">
+                Ocean Freight
+            </a>
+
+        </div>
+
+
+        <div>
+
+            <h4>Support</h4>
+
+            <a href="#tracking">
+                Track Shipment
+            </a>
+
+            <a href="#contact">
+                Contact Support
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="copyright">
+
+        © 2026 PrimeAxis.
+        London, United Kingdom.
+        All rights reserved.
+
+    </div>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
